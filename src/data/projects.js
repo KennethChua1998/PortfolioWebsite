@@ -6,7 +6,7 @@ export const projects = [
       'Hackathon project turning passive CCTV into intelligent surveillance. ESP32 cameras detect locally with YOLO, then escalate ambiguous events to Qwen in the cloud for natural-language verification, so only meaningful, explained alerts reach you.',
     technologies: ['Flutter', 'FastAPI', 'YOLO', 'Qwen', 'ESP32', 'Alibaba Cloud'],
     githubUrl: null,
-    liveUrl: 'https://erlang-vision.duckdns.org/',
+    liveUrl: null,
     slidesUrl: 'https://medium.com/@nicholasooi10/from-passive-cctv-to-intelligent-surveillance-agents-building-erlang-ai-vision-with-qwen-and-ffd1d16ebfb1',
     slidesLabel: 'Write-up',
     imageUrl: '/project_screenshot/erlang_vision.webp',
