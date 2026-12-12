@@ -16,22 +16,6 @@ export const projects = [
     aiLabel: 'Agentic Coding',
   },
   {
-    id: 1,
-    title: 'NoteRx',
-    description:
-      'Mobile app that transcribes patient-doctor conversations into clinical notes using on-device AI. All recordings stay local for patient privacy.',
-    technologies: ['React Native', 'Expo', 'TypeScript', 'On-Device AI', 'Speech-to-Text'],
-    githubUrl: null,
-    liveUrl: null,
-    slidesUrl: null,
-    imageUrl: null,
-    confidential: true,
-    status: 'Hobby Project',
-    year: '2026',
-    aiAssisted: true,
-    aiLabel: 'Agentic Coding',
-  },
-  {
     id: 2,
     title: 'Divitiae',
     description:
